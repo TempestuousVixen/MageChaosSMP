@@ -673,6 +673,10 @@ hash = "95ffab8bccbde719cb4e9df7eee37a26050fb27642ef1c48091d2429f3975c48"
 metafile = true
 
 [[files]]
+file = "mods/kotlinforforge-5.13.0-all.jar"
+hash = "1aa52c3e992d8ee4d1b9e9bdb0c62bf7ad03845195136d63f312ade6f30809de"
+
+[[files]]
 file = "mods/krypton-fnp.pw.toml"
 hash = "79dfa5a1379e15243eefe47987704cf9a317e2ae7a714de6ec577c758bc68fef"
 metafile = true
