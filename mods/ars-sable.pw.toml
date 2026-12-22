@@ -1,25 +1,14 @@
-filename = 'ars_sable-1.21.1-1.3.1.jar'
-name = 'Ars Sable'
-side = 'both'
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21', '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.3.1'
+name = "Ars Sable"
+filename = "ars_sable-1.21.1-1.3.1.jar"
+side = "both"
 
 [download]
-hash = '833fb737882ecfbb7ea3d5e9ce785ddd4112f22390eb9b9827f7ef225741057dcfd0f8aeb2673a121e4b44d03b4bc4c58e0898afe83f3663317f2b0cc22922f2'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/gmQUWgeV/versions/gkI8tyW1/ars_sable-1.21.1-1.3.1.jar'
+url = "https://cdn.modrinth.com/data/gmQUWgeV/versions/gkI8tyW1/ars_sable-1.21.1-1.3.1.jar"
+hash-format = "sha256"
+hash = "6eff140121439b2b5ae8755148ae753701bbb62dbd766959e1d2345b1a6cc1bd"
+mode = "url"
 
+[update]
 [update.modrinth]
-mod-id = 'gmQUWgeV'
-version = 'gkI8tyW1'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'T9PomCSv'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'cC0JkO8i'
-type = 'REQUIRED'
+mod-id = "gmQUWgeV"
+version = "gkI8tyW1"

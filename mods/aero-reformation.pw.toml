@@ -1,41 +1,14 @@
-filename = 'aero_reformation-1.3.3.7.jar'
-name = 'Aero-Reformation'
-side = 'both'
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.3.3.7'
+name = "Aero-Reformation"
+filename = "aero_reformation-1.3.3.7.jar"
+side = "both"
 
 [download]
-hash = 'ff5b6a21acc2a0a075782e4d485caf5561164be14f1a902b0ba95bd7dd4c420912047a9c4641e75c86a657d95a20a302dea244766d17dd945dc035af6fbafc5e'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/EYJ4oFpq/versions/cUMsnTnr/aero_reformation-1.3.3.7.jar'
+url = "https://cdn.modrinth.com/data/EYJ4oFpq/versions/cUMsnTnr/aero_reformation-1.3.3.7.jar"
+hash-format = "sha256"
+hash = "2d478eb39b34e2e05afc7d0a7bf9378e866eccccda1ceb46898ee4b1615163e7"
+mode = "url"
 
+[update]
 [update.modrinth]
-mod-id = 'EYJ4oFpq'
-version = 'cUMsnTnr'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'BLu2Yqfq'
-type = 'OPTIONAL'
-version = 'AntNFNAx'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'LNytGWDc'
-type = 'REQUIRED'
-version = 'UjX6dr61'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'GWp4jCJj'
-type = 'REQUIRED'
-version = 'bsGaXKEd'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'oWaK0Q19'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'T9PomCSv'
-type = 'REQUIRED'
-version = 'hyQUls27'
+mod-id = "EYJ4oFpq"
+version = "cUMsnTnr"

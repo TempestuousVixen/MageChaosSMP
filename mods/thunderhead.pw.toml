@@ -1,18 +1,14 @@
-filename = 'thunderhead-neoforge-1.2.0.jar'
-name = 'Thunderhead - Lightning & Thunder Overhaul'
-side = 'both'
-x-prismlauncher-dependencies = []
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.2.0'
+name = "Thunderhead - Lightning & Thunder Overhaul"
+filename = "thunderhead-neoforge-1.2.0.jar"
+side = "both"
 
 [download]
-hash = 'c37d9b344464e11c9fcb49a490da6661c1d4a23bf299d40e1428e1c70cdd08dbcf323aa9697bc9c18aac61ddba1925195f6d8df24eaf9e1fa6107f71e7854852'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/4vZu78yd/versions/nZZf3Drh/thunderhead-neoforge-1.2.0.jar'
+url = "https://cdn.modrinth.com/data/4vZu78yd/versions/nZZf3Drh/thunderhead-neoforge-1.2.0.jar"
+hash-format = "sha256"
+hash = "49065f92e0742809b357eed17604501199cd270f7609f0e029a8265ef845440b"
+mode = "url"
 
+[update]
 [update.modrinth]
-mod-id = '4vZu78yd'
-version = 'nZZf3Drh'
+mod-id = "4vZu78yd"
+version = "nZZf3Drh"

@@ -1,21 +1,14 @@
-filename = 'autumnity-1.21.1-6.1.1.jar'
-name = 'Autumnity'
-side = 'both'
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '6.1.1'
+name = "Autumnity"
+filename = "autumnity-1.21.1-6.1.1.jar"
+side = "both"
 
 [download]
-hash = '1057624d51bd25d57d8d14c46f51a928e3b17055dd30bb50b86bac571ff92d7060d9bb2a795a9467750cc5ff0d119e7a27e9f0d9bd94a440202fc9d64e497cd2'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/cRh6MJ6n/versions/5Jti2DJf/autumnity-1.21.1-6.1.1.jar'
+url = "https://cdn.modrinth.com/data/cRh6MJ6n/versions/5Jti2DJf/autumnity-1.21.1-6.1.1.jar"
+hash-format = "sha256"
+hash = "6147ccd79a6f30d84b6d8fc930b7fc0d5a8cf5553d93eaeb90aa482c05add360"
+mode = "url"
 
+[update]
 [update.modrinth]
-mod-id = 'cRh6MJ6n'
-version = '5Jti2DJf'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'VsM5EDoI'
-type = 'REQUIRED'
+mod-id = "cRh6MJ6n"
+version = "5Jti2DJf"

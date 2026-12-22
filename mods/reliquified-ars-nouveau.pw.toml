@@ -1,25 +1,14 @@
-filename = 'reliquified_ars_nouveau-1.21.1-0.8.2.jar'
-name = 'Reliquified Ars Nouveau'
-side = 'both'
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '0.8.2'
+name = "Reliquified Ars Nouveau"
+filename = "reliquified_ars_nouveau-1.21.1-0.8.2.jar"
+side = "both"
 
 [download]
-hash = 'd42b2740e1c67c89103d7804c152540955887714b292c19f5ab4e2b2e3527bf99b5cac588caefb26e2f680481b0ebd20424e1fcc69e28373e32ceef9bf0323f2'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/qNOCEdeg/versions/wglJA85h/reliquified_ars_nouveau-1.21.1-0.8.2.jar'
+url = "https://cdn.modrinth.com/data/qNOCEdeg/versions/wglJA85h/reliquified_ars_nouveau-1.21.1-0.8.2.jar"
+hash-format = "sha256"
+hash = "249808d406325a28f34d01e1fe71009d7e17fba69ff32194e2e92ddff8272823"
+mode = "url"
 
+[update]
 [update.modrinth]
-mod-id = 'qNOCEdeg'
-version = 'wglJA85h'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'OCJRPujW'
-type = 'REQUIRED'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'TKB6INcv'
-type = 'REQUIRED'
+mod-id = "qNOCEdeg"
+version = "wglJA85h"

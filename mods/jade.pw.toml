@@ -1,21 +1,14 @@
-filename = 'Jade-1.21.1-NeoForge-15.11.0.jar'
-name = 'Jade 🔍'
-side = 'both'
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'beta'
-x-prismlauncher-version-number = '15.11.0+neoforge'
+name = "Jade 🔍"
+filename = "Jade-1.21.1-NeoForge-15.11.0.jar"
+side = "both"
 
 [download]
-hash = 'c26cc015e2282eaad9e8810e78bbb418cdfeb4393734ef7bcfeafa8217769fdf297b03e11613457a34f06350f8ef6984c118dfb7324f8dd22a95cbc65db4ddf4'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/nvQzSEkH/versions/j3kLnyzH/Jade-1.21.1-NeoForge-15.11.0.jar'
+url = "https://cdn.modrinth.com/data/nvQzSEkH/versions/j3kLnyzH/Jade-1.21.1-NeoForge-15.11.0.jar"
+hash-format = "sha256"
+hash = "940af75d04513b07774ae29f3427cb45d2f13a89e6ab7c114415c2dc066ae984"
+mode = "url"
 
+[update]
 [update.modrinth]
-mod-id = 'nvQzSEkH'
-version = 'j3kLnyzH'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'u6dRKJwZ'
-type = 'OPTIONAL'
+mod-id = "nvQzSEkH"
+version = "j3kLnyzH"

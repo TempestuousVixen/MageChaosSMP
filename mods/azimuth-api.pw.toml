@@ -1,21 +1,14 @@
-filename = 'azimuth-1.4.10.jar'
-name = 'Azimuth API'
-side = 'both'
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '1.4.10'
+name = "Azimuth API"
+filename = "azimuth-1.4.10.jar"
+side = "both"
 
 [download]
-hash = '29d2ee1b146d91047bc265a4902d43c20a825005921aeb9c7c4e96be0ae880b1bc842ca5e2b9c607dc46bede744ab023dc5ba8876ac8892f06d3550637819349'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/RpH8tmT1/versions/dxtZVosY/azimuth-1.4.10.jar'
+url = "https://cdn.modrinth.com/data/RpH8tmT1/versions/dxtZVosY/azimuth-1.4.10.jar"
+hash-format = "sha256"
+hash = "e9f56d10a6ae56c8d02d2e9e1668c7b70d545d8e20cf4972f0710e9b01989d8a"
+mode = "url"
 
+[update]
 [update.modrinth]
-mod-id = 'RpH8tmT1'
-version = 'dxtZVosY'
-
-[[x-prismlauncher-dependencies]]
-addonId = 'LNytGWDc'
-type = 'REQUIRED'
+mod-id = "RpH8tmT1"
+version = "dxtZVosY"

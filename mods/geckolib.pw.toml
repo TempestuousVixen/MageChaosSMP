@@ -1,18 +1,14 @@
-filename = 'geckolib-neoforge-1.21.1-4.9.6.jar'
-name = 'Geckolib'
-side = 'both'
-x-prismlauncher-dependencies = []
-x-prismlauncher-loaders = [ 'neoforge' ]
-x-prismlauncher-mc-versions = [ '1.21.1' ]
-x-prismlauncher-release-type = 'release'
-x-prismlauncher-version-number = '4.9.6'
+name = "Geckolib"
+filename = "geckolib-neoforge-1.21.1-4.9.6.jar"
+side = "both"
 
 [download]
-hash = '71c0a40068fcaeae30d22aae098de107a50d3584aac38f38e0479bd299e7bc1529c8bbdcf1176a7b92ed95fb841e636f07afeb41ab205a5e9ee857231409cf33'
-hash-format = 'sha512'
-mode = 'url'
-url = 'https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar'
+url = "https://cdn.modrinth.com/data/8BmcQJ2H/versions/k7D9pAsm/geckolib-neoforge-1.21.1-4.9.6.jar"
+hash-format = "sha256"
+hash = "f1d8bb6beb736d566e1ef5f9cf53ffe32d820668c79ca4599c856c61f4aed9ee"
+mode = "url"
 
+[update]
 [update.modrinth]
-mod-id = '8BmcQJ2H'
-version = 'k7D9pAsm'
+mod-id = "8BmcQJ2H"
+version = "k7D9pAsm"
