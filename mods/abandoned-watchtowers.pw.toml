@@ -1,0 +1,18 @@
+filename = 'watchtower_building-7.2-neoforge-1.21.1.jar'
+name = 'Abandoned Watchtowers'
+side = 'both'
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '7.2'
+
+[download]
+hash = '27b363008f8e4df1f6a7619f1e9ba41ecaa254ffe60af43e1a80a0f740453a4a99ee96bd661221798080ced5d5ebc986c6d7e8eac24480a463381ef124d58ffc'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/XaDXUYLc/versions/3w4SkLO2/watchtower_building-7.2-neoforge-1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'XaDXUYLc'
+version = '3w4SkLO2'

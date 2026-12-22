@@ -1,0 +1,25 @@
+filename = 'hex_ars_link-1.21.1-0.9.5.2.pre67.jar'
+name = 'Hex-Ars Linker'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'alpha'
+x-prismlauncher-version-number = '1.21.1-0.9.5.2.pre67'
+
+[download]
+hash = '82ed193a5423883f613762628f38a7effcb966f881a72238e773a99bfd77ea0c0f91f4f57e8fae571a62f7025cfc889319037520b565ab00ad267389edad6334'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/Yntfg3XG/versions/7Vh5Wayc/hex_ars_link-1.21.1-0.9.5.2.pre67.jar'
+
+[update.modrinth]
+mod-id = 'Yntfg3XG'
+version = '7Vh5Wayc'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nTW3yKrm'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'TKB6INcv'
+type = 'REQUIRED'

@@ -1,0 +1,21 @@
+filename = 'large_meals-1.21.1-1.1.1.jar'
+name = 'Large Meals'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.21.1-1.1.1'
+
+[download]
+hash = '07ffea35363c6e2bf2bdd82ac1d379fd6a176d1b34126778daa2b7027b07b1bbdfd4ef2d57e977fb07e986a9b25da760069f84e54ee62b76b46c95d616125b86'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/vf2Brcj3/versions/yEsyweLf/large_meals-1.21.1-1.1.1.jar'
+
+[update.modrinth]
+mod-id = 'vf2Brcj3'
+version = 'yEsyweLf'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'R2OftAxM'
+type = 'REQUIRED'

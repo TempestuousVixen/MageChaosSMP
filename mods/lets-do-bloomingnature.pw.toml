@@ -1,0 +1,29 @@
+filename = 'letsdo-bloomingnature-neoforge-1.1.15.jar'
+name = "[Let's Do] BloomingNature"
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '1.1.15'
+
+[download]
+hash = '64b4abde9fd05a9587a6d2d308f265404712379d9a20667fb04a5f9c79ddbb952c40525de4cff8a3b4f7e16e95e4f201b35f3bd4db9131ef732b840973e0fe4f'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/4Vno77MY/versions/qCTTTYat/letsdo-bloomingnature-neoforge-1.1.15.jar'
+
+[update.modrinth]
+mod-id = '4Vno77MY'
+version = 'qCTTTYat'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'lhGA9TYQ'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'iGEl6Crx'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fUmGbGfK'
+type = 'REQUIRED'

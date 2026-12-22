@@ -1,0 +1,13 @@
+name = "MageChaos"
+author = "TempestVixen"
+version = "0.0.1"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "df39d745fe31692b3c74a6ebe357f9914d6cfa5121d077a89937041f76c27119"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.267"

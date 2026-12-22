@@ -1,0 +1,29 @@
+filename = 'neoorigins-3.0.1+1.21.1.jar'
+name = 'Neo Origins'
+side = 'both'
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = 'v3.0.1+1.21.1'
+
+[download]
+hash = '04d3cffe54f457ab1e5bd9fa498f08ab48ab0e09a19eccbfc597b790a84d5b5db2b2e281162109045a82bd250d7531bbdd2856866a1f88346756021c9fe40b90'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/RUtQ9kfe/versions/W9ZtyPEd/neoorigins-3.0.1%2B1.21.1.jar'
+
+[update.modrinth]
+mod-id = 'RUtQ9kfe'
+version = 'W9ZtyPEd'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'nvQzSEkH'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'fRiHVvU7'
+type = 'OPTIONAL'
