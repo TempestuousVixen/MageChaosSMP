@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "mods/HexAutomata-neoforge-1.21.1-0.3.5.3.pre68.jar"
+hash = "9ac85f6e36446cb77426324b2ae4095dfbd7a546bb139b930797e766a5a13fa0"
+
+[[files]]
 file = "mods/abandoned-watchtowers.pw.toml"
 hash = "0aa80c2b8e12174aaac51c9da04f7cb778e33f1e0c6389bc32e6f14cb018a0c1"
 metafile = true
@@ -81,21 +85,6 @@ hash = "60f517b94fe58da2089b51cd624c2ecc6a515031ba383c06c3cafa12bffbab34"
 metafile = true
 
 [[files]]
-file = "mods/ars-elemental.pw.toml"
-hash = "0d4c9d5bd551ba46cc895e56af0b6c382ced29754de18d70ec8cbfc728188839"
-metafile = true
-
-[[files]]
-file = "mods/ars-musique.pw.toml"
-hash = "2d954e52205302a521928ffa988ed4b204c7af97c8abe4773272a5fb6da3772e"
-metafile = true
-
-[[files]]
-file = "mods/ars-n-spells.pw.toml"
-hash = "b3a05c93f9c67aa9365a0eea95476b48af19f87afb660efc7e2a440dfa61ba0c"
-metafile = true
-
-[[files]]
 file = "mods/ars-nouveau.pw.toml"
 hash = "c3552e58c984c2e13ff26a73c4e5ff6d1051504f298e0823021b59418e1500ce"
 metafile = true
@@ -111,14 +100,24 @@ hash = "4e9894652dd3ce81a3e0d4344003a8d6de668f7a9f4e41b4912046dd37f47153"
 metafile = true
 
 [[files]]
-file = "mods/ars-technica.pw.toml"
-hash = "1eeb04f3b32c13efa1f8a2c83630c08c2a4a522229578044d62f0139e62a0559"
-metafile = true
+file = "mods/ars_elemental-1.21.1-0.7.12.4.jar"
+hash = "558f02908198666a19b5d9e026e53804a111fb9ed8066c4af04cb10826fc349a"
 
 [[files]]
-file = "mods/ars-zero.pw.toml"
-hash = "b078e5c1c71509742b88a08c35aa80cf44482ee46d25be095cd94267dbbcee25"
-metafile = true
+file = "mods/ars_musique-1.21.1-2.3.1.jar"
+hash = "551f57e5c9af1736457c6d8ad128828aded6ab608ee9ffc76a08f08197bac619"
+
+[[files]]
+file = "mods/ars_n_spells-3.5.1.jar"
+hash = "12c77abf5fab8fdd255a4810a50d6a933d2ff6083328c19693de56f36844bb8f"
+
+[[files]]
+file = "mods/ars_technica-1.21.1-2.7.6.jar"
+hash = "64b70f39f8c8ca38262c69e2b84a6494a8a11c8ef7e570d8136b1818d5d3159d"
+
+[[files]]
+file = "mods/ars_zero-1.21.1-2.1.0.jar"
+hash = "6c168c6c1ff7b00a2b361acdc4a647ce0540e21eed19e0db843eba231a1ed32c"
 
 [[files]]
 file = "mods/arsdelight.pw.toml"
@@ -244,6 +243,10 @@ metafile = true
 file = "mods/colorwheel.pw.toml"
 hash = "6eaf35866c6c7041c185ae3eae1d5747560e7336488597232b14b30bb7027651"
 metafile = true
+
+[[files]]
+file = "mods/continuity-3.0.0+0.0.1+1.21.1.neoforge-all.jar"
+hash = "324b943f53b7843c225426ea0f4313f6bba8d4218f0dd76b872d55bcf22aa227"
 
 [[files]]
 file = "mods/controlling.pw.toml"
@@ -546,13 +549,12 @@ hash = "214cc9db18d901460410da7fbce56c47a136cf2e449b3b5aeb875db9749c2c4d"
 metafile = true
 
 [[files]]
-file = "mods/hexal-0.3.1-NEOFORGE-DEVEL-pre-13.jar"
-hash = "baa8d266fd1e7b710dbb3a1ab83978964a4032471a0e1810d6e06548fef86048"
+file = "mods/hexParse-neoforge-1.21.1-1.12.1.1.pre68.jar"
+hash = "ede5917fcbce6ec8dc32aff85525e42590df71900e1450a9a03154fa49ed6d31"
 
 [[files]]
-file = "mods/hexautomata.pw.toml"
-hash = "df63c36abdfb44d485de2a08450a91c2066bebec2898f1b6f0e6b3fb6ede216e"
-metafile = true
+file = "mods/hexal-0.3.1-NEOFORGE-DEVEL-pre-13.jar"
+hash = "baa8d266fd1e7b710dbb3a1ab83978964a4032471a0e1810d6e06548fef86048"
 
 [[files]]
 file = "mods/hexcassettes-neoforge-1.0.2+1.21.1.jar"
@@ -561,11 +563,6 @@ hash = "107e5854323d745c6e508cda833f08ebed7b235a03fcf88bb7d35922daee242c"
 [[files]]
 file = "mods/hexcasting-neoforge-1.21.1-0.12.0-devel-pre-68.jar"
 hash = "29395c7f2c828d25e5965fd110c7f3741e4634031dcd27a783a000802857da0c"
-
-[[files]]
-file = "mods/hexparse.pw.toml"
-hash = "a82d9de2c6f5e0d6245113f7b59bf635185640f586bcf8a756411d4138b2eb82"
-metafile = true
 
 [[files]]
 file = "mods/immediatelyfast.pw.toml"
@@ -607,14 +604,13 @@ hash = "e98d96057e9872e8195089c711b9719f7905ac4a7727b85116f66cce220e2a5c"
 metafile = true
 
 [[files]]
-file = "mods/irons-spells-n-spellbooks-aeronautics.pw.toml"
-hash = "cc868296edadabe18049b3114e7f2a61264000aa91be7f966adade5fc7b6eae1"
-metafile = true
-
-[[files]]
 file = "mods/irons-spells-n-spellbooks.pw.toml"
 hash = "0575aec929c70916e3210759cdeea9875c46caf90d62330b15c416213ab968a9"
 metafile = true
+
+[[files]]
+file = "mods/ironssablecompat-1.0.4.jar"
+hash = "8bfae20bdd87c457ff6b0922cf97f690205f1828c4f942b1cd615bf762171edf"
 
 [[files]]
 file = "mods/isskjs.pw.toml"
@@ -682,14 +678,13 @@ hash = "ced023dc6347aae8294d161f42e86d1269c3f20c5086e1924ff94a60daf6f15e"
 metafile = true
 
 [[files]]
-file = "mods/kubejs-ars-nouveau.pw.toml"
-hash = "2c033a77de76f219582f3ca7b6d67ff42bc91e98f84d248bf84b9fd75f88f483"
-metafile = true
-
-[[files]]
 file = "mods/kubejs.pw.toml"
 hash = "ffd87d1dda96d20e2c7498d44f76a962b3e036c5dc0b79b5fa8778fa13eb2581"
 metafile = true
+
+[[files]]
+file = "mods/kubejsarsnouveau-1.3.2.jar"
+hash = "5beedb785fc0a5f07ecff20645131d2cbf02d1c946a4ebb0657d9e2cbb8248cf"
 
 [[files]]
 file = "mods/lambdynamiclights.pw.toml"
@@ -737,11 +732,6 @@ hash = "41aef123562ddef3b0b524edc0177c752726c74a7b7e70a6303a3820b26792cf"
 metafile = true
 
 [[files]]
-file = "mods/lets-do-foundation.pw.toml"
-hash = "901a38909610fcc871ca70645bdb5096efb8724334c8765e9f1d2c66839aaa86"
-metafile = true
-
-[[files]]
 file = "mods/lets-do-furniture-another-furniture-handcrafted-create-sable.pw.toml"
 hash = "94e47fe0915918679748d5ab478d098f6d365bdddbb77bf3536c50eb8ae879cf"
 metafile = true
@@ -770,6 +760,10 @@ metafile = true
 file = "mods/lets-do-wildernature.pw.toml"
 hash = "9d64e0fd06ee01af34b41fb1b4c10e76a57332ecf9a76f733d2140dbe0d7ac73"
 metafile = true
+
+[[files]]
+file = "mods/letsdo-foundation-neoforge-1.1.2.jar"
+hash = "4b5f526c4b0bd77e236e94409bf1266de95e007a0409ba959c8ba9706bf59db3"
 
 [[files]]
 file = "mods/lithium.pw.toml"
@@ -881,11 +875,6 @@ hash = "875b041369385d02fe91d11290cdd0cc6359212e2903284bb142426867683536"
 metafile = true
 
 [[files]]
-file = "mods/neocontinuity.pw.toml"
-hash = "c13e490b4d20fc472eb67aed2a5ae0519b45dc923b892bf55a430af692aa075d"
-metafile = true
-
-[[files]]
 file = "mods/nightlights.pw.toml"
 hash = "5e71c1abee12a1911c96d968837cdb78a4b79bd226b58054b8652e8677b236b3"
 metafile = true
@@ -990,9 +979,8 @@ hash = "babf54fd44a3561bb873347eed5adad555597d949b0b9fc0660a457329209a92"
 metafile = true
 
 [[files]]
-file = "mods/reforgedplay-mod.pw.toml"
-hash = "e4da3327f070ea5a04f67ddc2f5ffacee5420237f18e6fb2ed5b5b0e844a3b25"
-metafile = true
+file = "mods/reforgedplaymod-1.21.1-0.3.jar"
+hash = "608481672d6afbd0926427e58dcbfb1c66421d9364aa00e67696bcdc9c5f5cc0"
 
 [[files]]
 file = "mods/relics-mod.pw.toml"
@@ -1145,9 +1133,8 @@ hash = "a9990c1e4ae5c5e63f3f7f64d57329f9cb8773a9bfb8283bd90d77866de4a99f"
 metafile = true
 
 [[files]]
-file = "mods/valhelsia-core.pw.toml"
-hash = "3b6643440a03de9e8170f29056d885f1cf8aad7af9d10a8c756cc6615c8b48ba"
-metafile = true
+file = "mods/valhelsia_core-neoforge-1.21.1-1.1.6.jar"
+hash = "ee9e4bf0d1b3d714b09f432b7bdb4efd2ecd50480776e0f8de1bca746c02bb7a"
 
 [[files]]
 file = "mods/vanillabackport.pw.toml"
@@ -1169,9 +1156,8 @@ file = "mods/world-casting-neoforge-1.21.1-0.0.1-11.jar"
 hash = "a2fb7f109371aaffe67735e3d9690f9bf9f6e74d7df5885fe22a77afac19c052"
 
 [[files]]
-file = "mods/worldedit.pw.toml"
-hash = "c0c9356d23050e42621023550a0cfa6a5892e079b512c128f939648fc267cf81"
-metafile = true
+file = "mods/worldedit-mod-7.3.8.jar"
+hash = "5e7752c97876d87411e3760bcc573cc431f43c453722e6959fa7fe54db1b01ca"
 
 [[files]]
 file = "mods/xaeros-minimap.pw.toml"
