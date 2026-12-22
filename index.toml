@@ -36,7 +36,7 @@ metafile = true
 
 [[files]]
 file = "mods/alternate-current.pw.toml"
-hash = "2ef35970070a123032cdd94afc828fe27a8d866aa22961ea28441dfeb9556da8"
+hash = "3ca972b3b0c097b0fc1e7d188a151fb4d1ca04771ea34fe158b30a1f8fc7365e"
 metafile = true
 
 [[files]]
@@ -181,7 +181,7 @@ metafile = true
 
 [[files]]
 file = "mods/biolith.pw.toml"
-hash = "a0ab1d764f960901488b8bc6e08d5edf8697cafd8ff7d7da1c052eb8778fb32e"
+hash = "b0d5cec2c37cb9ad9dc2889132e0014a18fb21c25e989544091deb8f47ef6afb"
 metafile = true
 
 [[files]]
@@ -698,7 +698,7 @@ metafile = true
 
 [[files]]
 file = "mods/leaves-be-gone.pw.toml"
-hash = "40e08d2c3ee3c81bcbc5e64cf840d4748e79cf6e63d8a127c5ec0384af719c9a"
+hash = "5207876dde9d055c05a09fee3bc2fb86424ad9391e54cddf968c8a0d2fdc02a8"
 metafile = true
 
 [[files]]
@@ -772,7 +772,7 @@ metafile = true
 
 [[files]]
 file = "mods/lithostitched.pw.toml"
-hash = "3f3c41ba684629db3673a1df34f451002d1f3d256d8b2dbc1e24c709a45d6763"
+hash = "520b4a2ea4c7f5a1713a63fe59b72edb66b1325683f9bb18849f0509c68d70ea"
 metafile = true
 
 [[files]]
@@ -906,7 +906,7 @@ metafile = true
 
 [[files]]
 file = "mods/oh-the-trees-youll-grow.pw.toml"
-hash = "fe0911ae2d4210beb3da15a3cd10dae4b0df2ed8135f1c7bf9de8494f9fecefc"
+hash = "31129bf0ba98b819c005ecdd7ed0f461d254c8985e1e779baeddcbe54819fabb"
 metafile = true
 
 [[files]]
@@ -1024,7 +1024,7 @@ metafile = true
 
 [[files]]
 file = "mods/rightclickharvest.pw.toml"
-hash = "38a481a23e75c2ac50004b4358f180cd9f71c538b3718403358c2066481d591e"
+hash = "cce2ec0ec41568f3c8a3c50ab8942c72ed112bc4a1fda2ef71ace0ca0382c2b9"
 metafile = true
 
 [[files]]
@@ -1049,7 +1049,7 @@ metafile = true
 
 [[files]]
 file = "mods/servercore.pw.toml"
-hash = "5efc94573f9e0bae831b47890f8735161abc070658b927c7ebf412eb974d053e"
+hash = "0e74b0e34ae4b4056d6217274198c10057704c7b4f740c17408609fcb2d9c5f5"
 metafile = true
 
 [[files]]
@@ -1186,32 +1186,32 @@ metafile = true
 
 [[files]]
 file = "mods/yungs-better-caves.pw.toml"
-hash = "d311591f5384e2ad2c5dc59d6ef7d441d7beaf0e44142b775152b40582ffb4f3"
+hash = "dbc18ece2f73be162651aefabbef050cbfdbdfdf44c57aaacec80e4d788ec06f"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-desert-temples.pw.toml"
-hash = "0b53e36e7760655836ab4675a3ae9b1efc01840d0cc4d2152e0d25c87ca4aa72"
+hash = "110ed3019891d958ec6520b3dfe7a926a4f9e3553cb12e6a1314eaafcb37d473"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-dungeons.pw.toml"
-hash = "43a7dd9888e9ef4e983e3d8f0cb31f3600de67624a0e9fe7497b7f0c9bf32a2e"
+hash = "9ca05fb90b788f2a4d5c1673c9cff663792a00ad8c495fad09fcb46e44aaf25b"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-mineshafts.pw.toml"
-hash = "076bd5e806ad1d904458d8c5be136bfc718238b9f58ebaece287630ac7adf34d"
+hash = "e47fb0ed2f2fbd110bd1e793d798bde9c74973a920286d08571aeed821387659"
 metafile = true
 
 [[files]]
 file = "mods/yungs-better-witch-huts.pw.toml"
-hash = "663e2ac454e9c6144455c6dd2da0ffd985545c83b3a04e3e040093b1aafbbe02"
+hash = "2d197c1269f0b442760a066736ce7244d4a8222b6fa10395c8a2817ea3e1739d"
 metafile = true
 
 [[files]]
 file = "mods/yungs-bridges.pw.toml"
-hash = "635ff1a9cf55dd45f71227661b20f714ff6545c6c6fa63a7adc4e910f07babee"
+hash = "50c8951f5a823238d132094eb817917f43ea89394b1f0ac95cc462fe9f5e2455"
 metafile = true
 
 [[files]]
@@ -1235,5 +1235,5 @@ metafile = true
 
 [[files]]
 file = "mods/zfastnoise.pw.toml"
-hash = "b757aa3f31533abd1f2bb3d9159f9e1c2f917f86279460cdab9c0a91d6ce315e"
+hash = "d483cbea355beee7d4aca44024f9cc9979df78dd4193a19bdf3d9d5fc0079eba"
 metafile = true
