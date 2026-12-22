@@ -1,0 +1,54 @@
+[
+  {
+    "user": {
+      "type": "player",
+      "name": "TempestVixen",
+      "uniqueId": "92d46e41-a926-4e95-b5fd-3fdc76fd4634"
+    },
+    "time": 1796291847001,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/8KFMhe0lcg"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "TempestVixen",
+      "uniqueId": "92d46e41-a926-4e95-b5fd-3fdc76fd4634"
+    },
+    "time": 1796107736120,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/8PKhOXjEIl"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "TempestVixen",
+      "uniqueId": "92d46e41-a926-4e95-b5fd-3fdc76fd4634"
+    },
+    "time": 1796107628725,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/EYvuF1uJcA"
+    }
+  },
+  {
+    "user": {
+      "type": "player",
+      "name": "TempestVixen",
+      "uniqueId": "92d46e41-a926-4e95-b5fd-3fdc76fd4634"
+    },
+    "time": 1796106901512,
+    "type": "Profiler (live)",
+    "data": {
+      "type": "url",
+      "value": "https://spark.lucko.me/AO2z3IQQxB"
+    }
+  }
+]

@@ -1,0 +1,25 @@
+{
+  "server": {
+    "allow_standalone_zoom": true
+  },
+  "zoom": {
+    "base_zoom_factor": 70,
+    "zoom_step_size": 30,
+    "smooth_zoom_in_out": true,
+    "start_zooming_animation_speed": 0.1,
+    "stop_zooming_animation_speed": 0.0,
+    "smooth_zoom_scroll_speed_percentage": 51,
+    "maximum_zoom_factor": 100,
+    "smooth_camera_movement_on_zoom": false,
+    "normalize_mouse_sensitivity_on_zoom": true,
+    "improve_third_person_zoom": true,
+    "hide_arms_when_zooming": true,
+    "show_hud": "only_spyglass",
+    "reset_zoom_factor_when_stop_zooming": true
+  },
+  "spyglass": {
+    "use_just_zoom_for_spyglass": true,
+    "spyglass_overlay": "only_spyglass",
+    "spyglass_sounds": "only_spyglass"
+  }
+}
