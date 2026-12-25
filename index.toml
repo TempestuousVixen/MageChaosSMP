@@ -3699,11 +3699,6 @@ hash = "fd4666c1c12347db41afacfe9959d98fad29e781ca49194f5cbfed170679e187"
 metafile = true
 
 [[files]]
-file = "mods/reactive-music.pw.toml"
-hash = "0635d1087627330472f86824890163f605beddb1690e65cd829a9fcbbc9fe173"
-metafile = true
-
-[[files]]
 file = "mods/reforgedplaymod-1.21.1-0.3.jar"
 hash = "608481672d6afbd0926427e58dcbfb1c66421d9364aa00e67696bcdc9c5f5cc0"
 
