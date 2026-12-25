@@ -1,0 +1,43 @@
+#The palette library (Swatchbook, part of Playable Dragons since 3.5.0). Whether its palettes roll on wild
+#dragons, and how rare each is, is set in the catalogue: /playabledragons swatchbook
+[library]
+	#Folder under the game directory holding more of the palette library: zips and folders of 6x1 palette PNGs,
+	#each with an optional library.json (see the README). The server reads it; clients get a copy over the network.
+	libraryFolder = "swatchbook"
+	#Also answer to the ids these palettes had as a Book of Dragons genetics pack (a collection's
+	#legacy_namespace, bookofdragons for packs made with the usual tools), so dragons that already wear them
+	#keep their colours after the pack is removed from BODGeneticsPacks. Off: a dragon that loads with such a
+	#palette carries art no pack provides, and FAUNA re-rolls its whole genetics.
+	legacyAliases = true
+	#Use the 3000-palette Swatch Library built into the jar, as the collection swatch_library.
+	#A zip or folder of that name in the library folder replaces it (a newer library drops in without a mod update);
+	#false leaves only the library folder.
+	builtinLibrary = true
+	#When a server (or a singleplayer world) starts, rename genetics packs in BODGeneticsPacks whose every
+	#palette the library already ships - same names (or aliases), same colours, no markings - to <name>.zip.disabled,
+	#so they stop costing every player megabytes at login. Dragons wearing their palettes keep their colours
+	#through the legacy aliases (so nothing is parked while legacyAliases is off). Rename a parked file back to undo.
+	#Only while the library rolls on wild dragons (the catalogue's Wild rolls switch): with that off such a pack is
+	#what makes its palettes roll here, and it stays.
+	parkCoveredPacks = true
+	#Keep the art versions a parked pack declared in force. A genetics pack may declare an art_version per
+	#species, the last pack read wins, and FAUNA replaces the whole genetics of every dragon that was saved under a
+	#LOWER art version than its species has when it loads. So the mod carries a parked pack's art versions on, as a
+	#tiny data pack under the parked pack's own id (config/swatchbook/parked/<pack>), read where the pack was read.
+	#false: they are dropped - species go back to what the other packs and the game say, and where that is higher,
+	#every dragon saved under the pack is regenerated at its next load. While this is false, a pack that declares
+	#art versions is not parked at all.
+	carryArtVersions = true
+
+#The catalogue and its commands
+[server]
+	#Permission level needed for /playabledragons swatchbook (2 = operator).
+	# Default: 2
+	# Range: 0 ~ 4
+	permissionLevel = 2
+	#Warn at server start (and in /pd swatchbook status) when the genetics packs in BODGeneticsPacks make
+	#FAUNA's per-login genetics sync larger than this many KB. FAUNA itself warns at 900 KB; a species whose
+	#pack JSON passes 2 MB kicks every joining client.
+	# Default: 900
+	# Range: 0 ~ 1000000
+	warnPackSyncKB = 900

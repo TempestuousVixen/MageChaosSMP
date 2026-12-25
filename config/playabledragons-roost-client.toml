@@ -1,0 +1,29 @@
+[cloud]
+	#Use the online roost. The roost belongs to your Minecraft account: the mod signs in the way the game joins
+	#a server (your account is confirmed by Mojang; your login never leaves Mojang). What is stored: the dragons
+	#you put in with the Roost Controller (their complete data), your friends list and your mailbox. false = the
+	#controller does nothing but keep local backups, and the roost screen is offline.
+	enabled = true
+	#Address of the roost service. Must be https (http is accepted for localhost only). Servers you summon on
+	#must use the same service, or they cannot find your dragons.
+	url = "https://updates.dragonsphere.io/roost/api.php"
+
+[backups]
+	#Also write every dragon you store to roost/backups/ in this game folder, as SNBT text, before it leaves the world.
+	local = true
+
+[mail]
+	#Say in chat how many cards wait in your mailbox when you join a world.
+	noticeOnJoin = true
+
+[packs]
+	#Take the genetics packs a server hands over when you join it. They are checked, cleaned down to their textures,
+	#kept in playabledragons/packs/cache in this game folder and shown only while you are on that server: no restart,
+	#and nothing is written into your own BODGeneticsPacks folder. false = dragons that wear art you lack show without it.
+	fromServer = true
+	#How much (MB) to fetch from one server at most.
+	# Default: 256
+	# Range: 1 ~ 4096
+	maxMB = 256
+	#Say in chat when a new pack appears in BODGeneticsPacks while the game runs, with a click to enable it at once.
+	watchFolder = true

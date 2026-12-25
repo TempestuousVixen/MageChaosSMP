@@ -1,0 +1,39 @@
+[cloud]
+	#Keep a copy of every design you Save in your online folder, so it can be loaded in any
+	#world, save or instance you play with this Minecraft account (Load page, "Online").
+	#The folder belongs to your Minecraft account: the studio signs in the way the game joins
+	#a server (your account is confirmed by Mojang; your login never leaves Mojang), and only
+	#you can read or change it. What is stored: the design (genes, colours, markings), its
+	#name and species. false = nothing is sent and nothing is fetched; the studio's Load page
+	#has the same switch.
+	enabled = true
+	#Address of the design folder service. Must be https (http is accepted for localhost only).
+	url = "https://updates.dragonsphere.io/genos/api.php"
+	#Set by the studio once it has shown its one-time note that saved designs are also kept online.
+	introduced = false
+
+[screen]
+	#The size the studio is drawn at, as a GUI scale of its own: 1 = smallest, each step one
+	#screen pixel more per GUI pixel. 0 = automatic: a size that leaves the studio room to show
+	#the editor and the preview side by side, and never larger than your own GUI scale.
+	#The studio's - and + buttons (top right) set this.
+	# Default: 0
+	# Range: 0 ~ 16
+	scale = 0
+	#Shade the preview dragon with the inventory's lamps. false (the default) shows every
+	#colour as it is painted, with no light and shade.
+	previewLit = false
+	#The font the studio is written in: GAME (the game's own font) or one of the pixel fonts
+	#that come with it. The studio's Settings page (the cog, top right, or the Settings row on
+	#its Home page) lists them with their makers and switches between them; a font the studio
+	#cannot be drawn in at its present size is replaced by the game's own until it can.
+	#Fonts: Nb Pixel Font Bundle by NimbleBeasts Collective (nimblebeastscollective.itch.io),
+	#Fibberish by Nathan Scott, Avenue Pixel by J. D. Jimenez (jdjimenez.itch.io).
+	#The studio's interface art is the asset pack "Tiny RPG - Mana Soul GUI" by tiopalada
+	#(tiopalada.itch.io).
+	#Allowed Values: GAME, ATARI_GAMES, AWEX, BEANSTALK, BITFANTASY, CELTIC_TIME, HABBO, KAREN_FAT, KUBASTA, LCD_BLOCK, MMX_SNES, ROCKBOX_COND, SANDY_FOREST, SQUARE_SOUNDS, TALLPIX, TINY_PIXIE, TINY_UNICODE, TRIPLE_N, FIBBERISH, AVENUE_PIXEL, AVENUE_PIXEL_STROKE, AVENUE_PIXEL_SOFT_STROKE
+	font = "GAME"
+	#The colours the studio is drawn in: BLACK, PURPLE (the asset pack's own), RED, GREEN or BLUE.
+	#The studio's Settings page switches between them.
+	#Allowed Values: BLACK, PURPLE, RED, GREEN, BLUE
+	theme = "BLACK"

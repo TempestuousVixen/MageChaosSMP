@@ -105,7 +105,7 @@ config_version = 1
 	#When false, no origin relocates the player on origin pick.
 	#Built-in, datapack and compat origins all spawn at the world's
 	#normal spawn point. Overrides ocean_origins.spawn_in_ocean.
-	teleports_enabled = true
+	teleports_enabled = false
 
 #Per-feature toggles for built-in ocean origins (abyssal, kraken, merling, siren).
 [ocean_origins]

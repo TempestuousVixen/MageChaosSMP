@@ -10,11 +10,11 @@ hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
 file = "config/CSC/Data/variables.data"
-hash = "64a2cc86e6ebb05741cd5e68813a80b899fdcd32955cac5e6102617a87146368"
+hash = "94fddce4e16ea8ce23c2608c854f498781d5b1b3cc4c86c2b9edc435cf077562"
 
 [[files]]
 file = "config/CSC/Log/CSC_Record.log"
-hash = "daab99669485f87f9e107a97ddd75724284b91805dcb0effaa924b1c339a2247"
+hash = "9657ebf7e03219c1314091ba6a1345a3db5160390f534d8eb167a382adc78117"
 
 [[files]]
 file = "config/CSC/config.toml"
@@ -713,20 +713,20 @@ file = "config/ars_nouveau/rewind.toml"
 hash = "927983e00266b0b3af2d78c1d5c10e791ed052e3cd8e525cc1bdb773845e921e"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_19.cfe"
-hash = "0233468198214ef363d48053e83bad583d8fc2486172ca98533568ce42f66799"
+file = "config/ars_nouveau/search_index/_21.cfe"
+hash = "8651b8826be059aba1469f17389016bcd0d76d7ebbd444caa16a41123137b862"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_19.cfs"
-hash = "a7d243655b92edecf9df053e153c9fe2a4bd6566ebbca700cbe986b83ae2700c"
+file = "config/ars_nouveau/search_index/_21.cfs"
+hash = "5d1e216e2cf9d7656ca0457e027c73492e38c0daa9599daa4f24b8f5b5464058"
 
 [[files]]
-file = "config/ars_nouveau/search_index/_19.si"
-hash = "48565963e0d4698ccb566c205a69e7edf830339c6d3fad4eb68c3456b15025f1"
+file = "config/ars_nouveau/search_index/_21.si"
+hash = "be8553cf3c5feb8f09186f60be7b8ff9dd581124908443619f5e6bc295ee4968"
 
 [[files]]
-file = "config/ars_nouveau/search_index/segments_1a"
-hash = "aec03fa2a7cd8216cd41e29c9ec8830c1c9a46bf0ebdcae1531eb1b348e29e17"
+file = "config/ars_nouveau/search_index/segments_22"
+hash = "317f1d5b1228e974efe695dc380155c8e52f28388928176a4c3f9a23957b7b83"
 
 [[files]]
 file = "config/ars_nouveau/search_index/write.lock"
@@ -1069,6 +1069,14 @@ file = "config/bits_n_bobs-server.toml"
 hash = "893dff0a92483f684c5be7f9a4bb89df6471c244d61bf49941ee2b00de4542b5"
 
 [[files]]
+file = "config/block_factorys_bosses-client.toml"
+hash = "1ff86fe2d701ae9ee1cd775c077b9f6edb6184144c3505ffc6312f3d71e9658c"
+
+[[files]]
+file = "config/block_factorys_bosses-server.toml"
+hash = "2e6624ed2974729727702aa11e9064c2b72a12e3e65488e09e2f44191354b403"
+
+[[files]]
 file = "config/bloomingnature-common-1.toml.bak"
 hash = "8b8163e275e20b2e40f5f9224636e6a91ba10960d1055e21e2ad585c364a3e92"
 
@@ -1105,6 +1113,14 @@ file = "config/bookofdragons-common.toml"
 hash = "44da009c1f444119e37bcf35f53bc13e74a0a4046c0770c1aad441a6c5572eaf"
 
 [[files]]
+file = "config/bookofdragons/book_lessons.json"
+hash = "2b28972b57194dea230fe5febd5fd998b1212958af9c123f9c3202d19674ede7"
+
+[[files]]
+file = "config/bosses_of_mass_destruction.json5"
+hash = "7564bd719243a64b1d00424eb4602b85415e578905de5a9587f5f10ff2427d1f"
+
+[[files]]
 file = "config/brewery-common.toml"
 hash = "535f8ce90deba5b91a2742f570c14ba419d095b0f097f066509140cf2208a55d"
 
@@ -1129,8 +1145,16 @@ file = "config/carryon-client.toml"
 hash = "865a366143df5f4d92941058c823ea48deb8445f6444b45e870331b16a444f0f"
 
 [[files]]
+file = "config/carryon-common-1.toml.bak"
+hash = "8d2a0e16e3ac1c59f3f94aebf8a0133d7e088370ff06071c661538ea7ae6a8e3"
+
+[[files]]
+file = "config/carryon-common-2.toml.bak"
+hash = "b16ee09ed854e972f9c38899948e810eb96d8e6dc037f3c014bc539b7d28032a"
+
+[[files]]
 file = "config/carryon-common.toml"
-hash = "61413d3baf24cd7106e2be4c2f62b0ede74258051daf0ed2a157ad7b3a73d1aa"
+hash = "5420aaaaaf925f257008b7ab0cd11f1218d49b977b76d919199695d20d9e3ecc"
 
 [[files]]
 file = "config/cataclysm-client.toml"
@@ -1385,6 +1409,14 @@ file = "config/cristellib/biomeswevegone/structure_toggle_config.json5"
 hash = "cbd58e410a2126df52e7e08529d54bedeb40bb5465b5cb1b81c64f689e922b16"
 
 [[files]]
+file = "config/cristellib/block_factorys_bosses/structure_placement_config.json5"
+hash = "5eefaf2ccfc3d8b6de14307f19a2954ac220a87cf90f3844cea6b1955d82866e"
+
+[[files]]
+file = "config/cristellib/block_factorys_bosses/structure_toggle_config.json5"
+hash = "da5f0c0e9ca5ed29c3ff602bb7b43c21edce66f54c1902d41d3f4c282d0a151f"
+
+[[files]]
 file = "config/cristellib/bloomingnature/structure_placement_config.json5"
 hash = "2bbb5040e73e52fb1e009d711785e0d0b620c85b309a63a0fba2488c6550b10a"
 
@@ -1407,6 +1439,14 @@ hash = "8cc6f0b3547ed11daa9f2946cd54d8491dbadb395f3ef0478c92a66cccebca51"
 [[files]]
 file = "config/cristellib/born_in_chaos_v1/structure_toggle_config.json5"
 hash = "05be3521038c8d3bbbec0dd4be0d5f3a82a8669a44b638bc654ea189d34ef270"
+
+[[files]]
+file = "config/cristellib/bosses_of_mass_destruction/structure_placement_config.json5"
+hash = "e5161a40f230f7e8fbdaa1034a94013d2bf975fccc13cdd7bdd862b7891447a2"
+
+[[files]]
+file = "config/cristellib/bosses_of_mass_destruction/structure_toggle_config.json5"
+hash = "634ac444ee2ae7b6b603d657e1fc169c02f9a3a83bc3b78f47bc27b0dbd6dd84"
 
 [[files]]
 file = "config/cristellib/brewery/structure_placement_config.json5"
@@ -1658,7 +1698,7 @@ hash = "ed04f6329b559cce2d764589754a213e0241881f6e48ed82f48d2c9c45511133"
 
 [[files]]
 file = "config/fabric/indigo-renderer.properties"
-hash = "5528e15b9d35d6e0b7ad92951693e844fef1b4f4912b2cc409d78dcc7ca65ef8"
+hash = "af78d92be242f3e86e66149d67c2bdc6031ff43a2058d25eb8efa8503a0da9b8"
 
 [[files]]
 file = "config/farm_and_charm-common.toml"
@@ -1822,7 +1862,7 @@ hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/iris.properties"
-hash = "52f2841e24869a88847b70c7dc7588d908d2a11c18013c9efadb23628bad16ae"
+hash = "d68f362d31254f13b3b4253a8b7587d7e289a104f7b8834277ba7cce34ed3321"
 
 [[files]]
 file = "config/irisflw-client.toml"
@@ -2146,7 +2186,7 @@ hash = "1d93dd8578e0e227f5639a3d56349bd3ee4026ee36628d883d0fe1689b2b6b2b"
 
 [[files]]
 file = "config/neoorigins/content.toml"
-hash = "25d8be39253961d792226bc2b1087c560e07c825b8526b80a40154d8e3a425dd"
+hash = "7d0f338f43462d135a526dd5caf6ca7d99113ce611677a0b8dbbcda6d7f6079e"
 
 [[files]]
 file = "config/neoorigins/gameplay-1.toml.bak"
@@ -2154,7 +2194,7 @@ hash = "8a45aef57f24a743a2da180a1976167beef05bbeb5f840668a11dc20baacaa28"
 
 [[files]]
 file = "config/neoorigins/gameplay.toml"
-hash = "98056c099133a567b43b603e7a4587bb734db7356e4db5a3773aa24068d5f275"
+hash = "f2b09fb2b9e85174f0bc2d78b6f042bff530363376fd4d3043378391b30f5ac5"
 
 [[files]]
 file = "config/neoorigins/hud.json"
@@ -2190,7 +2230,7 @@ hash = "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
 
 [[files]]
 file = "config/packetfixer.properties"
-hash = "e095b6f1c47561a71bacbc0a68054ed5e84fea31d11d2a7e58ea68cbcd60d0f8"
+hash = "2664eaccb943fe49434640dd842ec5eeb1eac75e6c951775696b25899dd92ccb"
 
 [[files]]
 file = "config/particle_core_config.toml"
@@ -2219,6 +2259,38 @@ hash = "d9a6d7cadb6d473cf087602d9866840d2bb7f2c16915267eb3f6fbf68d5d774d"
 [[files]]
 file = "config/picturesign.json"
 hash = "14069dae28830b30277fa8f71f29b0d4e018f1412f5447db464a4798632c3aa5"
+
+[[files]]
+file = "config/playabledragons-client.toml"
+hash = "81b702320a5806d9b125d2a591227d56c4aafaee7783e8582b0a9a6e6723607f"
+
+[[files]]
+file = "config/playabledragons-common.toml"
+hash = "2a095b8dc00b273ed59c424944c92f7aaab86990bda0ed5741f70ee38b2a1d54"
+
+[[files]]
+file = "config/playabledragons-roost-client.toml"
+hash = "61cbff6908545fdd0799817366f528c55eba5f5c8a6e6b296d3bc1b5db59605b"
+
+[[files]]
+file = "config/playabledragons-roost.toml"
+hash = "32f606f3a065acdf8808b522500de10b7ef7d94555683c029dfa04ebcf73c128"
+
+[[files]]
+file = "config/playabledragons-studio-client.toml"
+hash = "d9b8c4b72f00854ec0141745aef57441016272cc6d2f6853898be8dea0308956"
+
+[[files]]
+file = "config/playabledragons-studio.toml"
+hash = "5359205943b5a827b5c5b999cbd827a09e3b94b1b0f8e13adbc74d1d73388d5c"
+
+[[files]]
+file = "config/playabledragons-swatchbook.toml"
+hash = "6e8c9ebddf7fb09bfff7d5954725f476ba7a26714c5a31c2927354b104229c67"
+
+[[files]]
+file = "config/playabledragons/update-state.json"
+hash = "e702805d56c6fd8bb0054abff0dd9978d3fe6729e4445e8cfd54988d4e50cd3a"
 
 [[files]]
 file = "config/ponder-client.toml"
@@ -2514,7 +2586,7 @@ hash = "707efb31b166c476104f4d5d853299fc6670febb8db6c79159ecbc9a40f128d3"
 
 [[files]]
 file = "config/worldedit/worldedit.properties"
-hash = "5ad5a922e3a65b170e488b31b90a1a1230987ec459b8b052d989e7ea165666c0"
+hash = "2c2f4181c71fe8bb86a12c8b9242ea17dbd4c438d4768a434ddfb2401d75ce22"
 
 [[files]]
 file = "config/xaero/lib/client.cfg"
@@ -2602,7 +2674,7 @@ hash = "d985bfc68899c91aa642736400472f6ab876dedaaef4b8c31f38b52d48de633d"
 
 [[files]]
 file = "config/zfastnoise.mixin.properties"
-hash = "74aafb14678f3dc689037e6b421c69624adfea8794c2cbe7060bb0745a02dfdb"
+hash = "6b62766bac641933ba7978759fb23a1132e21cd0239dfeeec31fa903035e6cee"
 
 [[files]]
 file = "mods/HexAutomata-neoforge-1.21.1-0.3.5.3.pre68.jar"
@@ -2799,8 +2871,23 @@ hash = "e8c1e5dea05ff2749975aa0c6483c1731d3596c31b7f206da2a8fe6da908ee3c"
 metafile = true
 
 [[files]]
+file = "mods/book-of-dragons.pw.toml"
+hash = "a246f05b1ea680b69e45475d99b38a1021da40e5da7a62ad69fdaf6edb76636f"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "ea8efd2057a403d17453e158a233adb1dc08ada44b3624c60bde991f28eb5902"
+metafile = true
+
+[[files]]
+file = "mods/bosses-of-mass-destruction-forge.pw.toml"
+hash = "f9bdd36deac2b07c1f52ae6d1555d5cfa5978b5929d0c6275dee00090b777f1f"
+metafile = true
+
+[[files]]
+file = "mods/bossesrise.pw.toml"
+hash = "0e56f42e94ad8f5cb794809a3bee74d4cc0786a7d56b1f97ffc113b4f9f7f7d4"
 metafile = true
 
 [[files]]
@@ -2816,6 +2903,11 @@ metafile = true
 [[files]]
 file = "mods/carry-on.pw.toml"
 hash = "c83ddd580e6dccf55cdbc1a9f2f3103922596536304d61cef106f69fa2ceddd9"
+metafile = true
+
+[[files]]
+file = "mods/cerbons-api.pw.toml"
+hash = "fc89192e976be730805d2fd7248eda42c6dfedeb7e295fa6ad3f721f5e3efdab"
 metafile = true
 
 [[files]]
@@ -3068,6 +3160,11 @@ hash = "f0d9699e3f8f58ecb919afab46fee42046d8ee2725645cfb404c17866a4ebaf4"
 metafile = true
 
 [[files]]
+file = "mods/enhanced-boss-bars-mod.pw.toml"
+hash = "11e27327a6217c7ca477a79f26060f943b1d06c654386aeb9fda955e4644da5b"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "3f4776ef324ab7634bb58fbb360c5c441979360adcafc4149ff8f0c1c6ebc30e"
 metafile = true
@@ -3100,6 +3197,11 @@ metafile = true
 [[files]]
 file = "mods/farmers-respite-unofficial-port.pw.toml"
 hash = "0295f4f76269a2be49ebdea7ebb99433ec2d129c58cb70689b21dbe3dfcf8c60"
+metafile = true
+
+[[files]]
+file = "mods/fauna-engine.pw.toml"
+hash = "f48284d1efd725dc3693682ef16c429795c407bbf39ceefa0e0fd1d64351f3b9"
 metafile = true
 
 [[files]]
@@ -3564,6 +3666,11 @@ hash = "4be89c91385ffaecb5a0cc405d644dc7387c6f05705630b26df333a226ffae08"
 [[files]]
 file = "mods/platform.pw.toml"
 hash = "7f3ca882738910ca2725955ab40a90dba75cfe592fa5a99412989cb120853ec5"
+metafile = true
+
+[[files]]
+file = "mods/playabledragons.pw.toml"
+hash = "9828f8fa4175f656c5566e5987aabda2a29cab72ca7ca1132367289e6a053ed7"
 metafile = true
 
 [[files]]

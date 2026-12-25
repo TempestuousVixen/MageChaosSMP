@@ -1,0 +1,103 @@
+#The roost service (cloud/roost/PROTOCOL.md). The server talks to it to confirm uploads and to claim dragons for summoning;
+#players' clients talk to it for everything else, signed in as their Minecraft account.
+[cloud]
+	#Address of api.php. Must be https (plain http is accepted for localhost only, the dev stand-in).
+	url = "https://updates.dragonsphere.io/roost/api.php"
+	#Before a stored dragon leaves the world, ask the service whether exactly the text this server produced
+	#arrived in the player's roost. Off = trust the client's word (offline/LAN servers without internet).
+	verifyStores = true
+	#Seconds to wait for the service.
+	# Default: 20
+	# Range: 5 ~ 120
+	timeoutSeconds = 20
+
+#Storing dragons with the Roost Controller
+[store]
+	#Players may store dragons from this server.
+	enabled = true
+	#Only a dragon the player has tamed (owner) can be stored.
+	ownerOnly = true
+	#Operators (permission level 2) may store any dragon, tamed by anyone or wild.
+	#(Never a dragon a player IS: a possessed body cannot be stored by anyone.)
+	opsStoreAny = true
+	#How close (blocks) the player must be to the dragon.
+	# Default: 6.0
+	# Range: 2.0 ~ 32.0
+	range = 6.0
+
+#Summoning stored dragons into this server
+[summon]
+	#Players may summon dragons from their roost here.
+	enabled = true
+	#Refuse a dragon whose colours or markings this server cannot resolve (a genetics pack it does not have).
+	#Off = spawn it anyway: a colour or marking that cannot be resolved here is replaced by another of the same
+	#rarity for the time being, and comes back by itself once the server has the pack.
+	refuseMissingPacks = true
+	#How far in front of the player (blocks) the dragon appears.
+	# Default: 3.0
+	# Range: 1.0 ~ 8.0
+	distance = 3.0
+	#Extra NBT keys removed from a dragon when it is summoned here (Passengers, Leash, Pos and Motion always are).
+	#Server owners who do not want items to travel between servers can add the inventory keys here.
+	stripKeys = []
+	#Keep the dragon's entity UUID (whistles and bonds refer to it). A dragon whose UUID is already in the world is refused.
+	keepUuid = true
+	#A dragon whose colours or markings come from a genetics pack this server does not have is let in with them:
+	#the server remembers the names of that art (nothing else of the pack: its own dragons roll what they rolled before),
+	#and players who have the pack see the dragon as it is. Off = such a dragon is refused or changed (refuseMissingPacks).
+	adoptArt = true
+	#How many names of art from packs this server lacks it remembers at most, over all dragons (each player's game is told them);
+	#the dragons one player brings take a sixteenth of that at most.
+	# Default: 4000
+	# Range: 0 ~ 100000
+	adoptArtMax = 4000
+	#Take in only dragons with papers: ones a verified server saw caught (the dragon market keeps that word).
+	#A dragon anybody could have made for nothing - in Geno Studio, with a spawn egg, in a world of their own - stays in
+	#its owner's roost. Always let in: what was last stored from this very server, a dragon of this server's own shop,
+	#and whatever an operator summons. Meant for a verified server; off = every dragon is let in, as before 3.4.0.
+	requirePapers = false
+	#On a server the roost service has verified: what a summoned dragon carries - what it holds and wears, its chest,
+	#what it drops - comes in with it only when a server vouches for its text: a dragon with papers, one that was stored from
+	#this server or another verified one, a copy from this server's shop. Any other text came through a player's game alone,
+	#and a chest of diamonds is typed into it in a minute; such a dragon arrives with a plain saddle at most. What an
+	#operator summons is let be. Off = every dragon brings what its text says (as before 3.4.0, and as on a server
+	#that is not verified).
+	loadNeedsPapers = true
+
+#Genetics packs (the zips and folders of BODGeneticsPacks)
+[packs]
+	#Hand this server's genetics packs to players who lack them. Their game fetches the packs when they join, shows the art
+	#for as long as they are here and needs no restart; nothing is written into their own BODGeneticsPacks folder.
+	#(A new pack in the folder is taken up without a restart by /pd roost packs enable.)
+	sendToClients = true
+	#A pack larger than this (MB) is not handed over.
+	# Default: 64
+	# Range: 1 ~ 1024
+	maxSendMB = 64
+
+#The dragon market (cloud/roost/PROTOCOL.md, "The market"): players' dragons for sale between servers, the bank that holds what a
+#sale brought, and this server's own shop. Nobody earns anything: what a buyer pays is destroyed here, half of a player's price
+#is written to the seller's bank, the other half is gone.
+[market]
+	#The market, the bank and the shop on this server. Off = the roost is a library, a mailbox and a friends list here.
+	enabled = true
+	#Players may buy other players' dragons here. Works only on a server the roost service has verified (/pd market).
+	buying = true
+	#Players may take what their bank holds out as items here. Works only on a verified server.
+	withdrawing = true
+	#This server's own shop: dragons its admins released, for anyone playing here. Needs no verification.
+	shop = true
+	#The permission level that may release dragons into this server's shop and take them out (2 = operators).
+	# Default: 2
+	# Range: 0 ~ 4
+	shopLevel = 2
+	#This server's name in the market and on bank entries. Empty = its MOTD.
+	name = ""
+
+	#What the market's four currencies are on this server: the item a buyer pays with and a withdrawal hands out.
+	#A server with a coin of its own can name it here.
+	[market.items]
+		diamond = "minecraft:diamond"
+		emerald = "minecraft:emerald"
+		iron = "minecraft:iron_ingot"
+		copper = "minecraft:copper_ingot"

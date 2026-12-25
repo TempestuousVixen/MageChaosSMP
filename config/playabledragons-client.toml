@@ -1,0 +1,90 @@
+[glow]
+	#How long a dragon's glowing markings take to ease in when its glow is switched on, and out
+	#again when it is switched off, in seconds (the glow key; other players' dragons too).
+	#0 = at once. Up to 1.14.1 this was a fixed 3 seconds.
+	# Default: 1.0
+	# Range: 0.0 ~ 10.0
+	easeSeconds = 1.0
+
+[camera]
+	#In dragon form, the first-person view looks out of the dragon's own eyes: the camera sits in
+	#the head of your body and goes where the head goes - turning, bobbing, reaching. Off = the
+	#view the engine gives a rider, from where a rider's head would be above the saddle (how it
+	#was up to 3.8.0).
+	firstPersonFromHead = true
+	#Draw nothing of the head you look out of - jaws, horns and ears with it - as the game draws
+	#nothing of your own body in first person; the neck and the rest of the body stay. Off = the
+	#head is drawn around the camera: raise eyeForward to see past it.
+	hideHeadInFirstPerson = true
+	#Blocks the first-person camera sits ahead of the eyes, along the view. 0 = at the eyes.
+	# Default: 0.0
+	# Range: 0.0 ~ 4.0
+	eyeForward = 0.0
+
+[keys]
+	#Kept by the mod; leave it alone. The default key layout your key binds were last brought
+	#to. Layout 2 (1.11.2) took five keys off keys Book of Dragons uses (Interact F, Threat H,
+	#Dig size J, Glow K, Roar R); layout 3 (1.12.1) took the Bite off Z, Book of Dragons 1.4.1's
+	#Target Lock key, onto H. A bind still on one of those old defaults is moved once, and this
+	#number is raised so that it never happens again - bind a key back there and it stays.
+	# Default: 1
+	# Range: 1 ~ 99
+	layout = 3
+
+[updates]
+	#Offer to install a newer Playable Dragons (and Geno Studio) with a pop-up on the title
+	#screen when the update host lists one. The check itself is [updates] in the common
+	#config. Off = only NeoForge's dot on the Mods button and a line in the log. The pop-up
+	#never appears for jars that automodpack (or another manager) serves from its own folder:
+	#those follow the server.
+	popup = true
+
+[titleScreen]
+	#A small panel in the bottom-right corner of the title screen for the Playable Dragons RP
+	#server: its name, who is online right now, a Join button, and an optional link. It starts
+	#folded to a one-line strip (minimized, below); off = no panel at all.
+	showServerPanel = true
+	#The panel's heading (next to the species egg icon).
+	title = "Playable Dragons RP"
+	#One short line under the heading.
+	tagline = "Become the dragon."
+	#The server's name as shown on the panel and added to the multiplayer list on Join.
+	serverName = "Playable Dragons"
+	#The server address the Join button connects to (host or host:port).
+	serverAddress = "playabledragons.modrinth.gg"
+	#Label of the optional link button (shown only when linkUrl is set).
+	linkLabel = "Discord"
+	#Web link of the optional button (a Discord invite, the website); empty = no button.
+	linkUrl = ""
+	#Species whose Book of Dragons egg icon heads the panel (a PDSpecies id, e.g. nightfury).
+	icon = "nightfury"
+	#The panel folded to its one-line strip (the egg, the heading, a dot in the status colour). On, as
+	#shipped: the panel starts folded. A click on the strip unfolds it, the - on the panel folds it
+	#again; the game remembers the last choice here.
+	minimized = true
+
+[screens]
+	#When joining a server fails because Mojang's sign-in service answers with a web page
+	#instead of an answer (it is down, or its front door turns the request away), the game
+	#shows that whole page as the reason: a screenful of HTML. On = the page's own title and
+	#heading in a sentence, and what it means, in its place. Only a reason that is a web page
+	#is touched; every other reason is shown as the game made it.
+	plainLoginErrors = true
+
+[holoGlint]
+	#Phylacteries and the other questline items shimmer with a holofoil effect shaped by
+	#their own icon instead of the vanilla enchantment glint. Off = vanilla glint
+	#(also what you get when the shader cannot load, e.g. under some shader packs).
+	enabled = true
+	#Brightness of the effect (vanilla's Glint Strength setting scales it too).
+	# Default: 1.0
+	# Range: 0.0 ~ 3.0
+	strength = 1.0
+	#How fast the bands ripple outward and the sparkles drift.
+	# Default: 1.0
+	# Range: 0.0 ~ 5.0
+	speed = 1.0
+	#How many rainbow bands span the icon's brightness range.
+	# Default: 2
+	# Range: 1 ~ 6
+	periods = 2

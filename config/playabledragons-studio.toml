@@ -1,0 +1,53 @@
+[genostudio]
+	#Who may use Geno Studio:
+	#  1 = OPs only (command and items)
+	#  2 = items only (the Geno Brush and the single-use Geno Studio Pass work for everyone;
+	#      /pd studio stays OP-only)
+	#  3 = any player (command and items)
+	# Default: 1
+	# Range: 1 ~ 3
+	permissionMode = 1
+	#Marking layers per body region (dorsal, wings, belly, ...) for every
+	#species. Applied on top of whatever the genetics packs define, so packs
+	#cannot fight each other over layer counts. Paint capacity scales along.
+	#0 = leave counts exactly as the packs define them. Eyes are never touched.
+	# Default: 6
+	# Range: 0 ~ 10
+	maxMarkingLayers = 6
+	#Point budget for a design's six attributes (Constitution, Athleticism, Agility,
+	#Prowess, Potency, Vigor). Each attribute is worth 0 to 18 points - Book of Dragons'
+	#own 0 to 100 score in steps of one grade on one gene - so a perfect dragon is 108
+	#points and a wild one averages 54. A design may not spend more than this.
+	#0 = unlimited (108 or more is the same). Enforced on Save and Play server-side; the
+	#editor shows the points and stops at the budget.
+	#Before 1.2.0 this counted the grade numbers themselves, which under Book of Dragons
+	#1.4 (where grade 1 is the BEST) let a perfect dragon through and only capped bad ones.
+	# Default: 60
+	# Range: 0 ~ 120
+	attributePointBudget = 60
+	#Play hands the player a Phylactery of Shadows holding the design.
+	#false = a new phylactery is created for them (Playable Dragons' questline is bypassed).
+	#true  = they must already carry an unused phylactery of the species (empty, never
+	#        bound) and Play fills that one instead.
+	playFillsCarriedPhylactery = false
+	#Spawn Tamed hands the dragon over ready to ride: a saddle in its saddle slot when the
+	#species is ridden (as Book of Dragons' own debug tame stick does).
+	#false = tamed and bonded, but the player brings their own saddle.
+	spawnTamedSaddled = true
+	#Book of Dragons replaces a dragon's whole genetics with a fresh wild roll when it is
+	#loaded after its species' art version went up (a newer Book of Dragons, or a genetics
+	#pack that names a higher art_version) or when one colour or marking it wears is in no
+	#installed pack any more (a pack removed, renamed or updated).
+	#Designs made in the studio and the dragons players are (Playable Dragons) are always
+	#kept out of that. This switch is for every OTHER dragon, wild and tamed:
+	#true  = they keep their genes too (the default); a colour or marking whose pack is gone
+	#        is replaced by another of the same rarity, that one alone, and comes back with
+	#        its pack. And when a pack changes how many marking layers a species has, no new
+	#        marking is rolled onto them; a layer there is no room for is kept and comes back
+	#        when there is room again.
+	#false = Book of Dragons' own rules for them: a new roll, and new markings on new layers.
+	keepAllDragonsThroughPackChanges = true
+	#Which living dragons a player may open in the studio (a Geno Brush used on a dragon,
+	#or /pd studio edit). Always: the dragon they are, and dragons tamed to them. OPs: any.
+	#true = a wild dragon as well. Never another player's dragon.
+	brushEditsWildDragons = false
