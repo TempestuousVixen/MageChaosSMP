@@ -2857,7 +2857,7 @@ metafile = true
 
 [[files]]
 file = "mods/better-block-entities.pw.toml"
-hash = "d00cc744eca0e59638df6610f1d3ebdbb763db0d63e6f47d35dcc7b9536f8258"
+hash = "8322bf1b04f27fa7e19e8a469e78fd34817f588ae4744a23446a9d17614279d5"
 metafile = true
 
 [[files]]
@@ -3001,7 +3001,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-deco.pw.toml"
-hash = "4252a7111db25bd76b5e50217da5bd9dd6e0c915de02736d1f726ca0226dbe32"
+hash = "55e2448f639aa6b20a42e5838b3e56d0c455f3d236cb60aed109d23da55986cc"
 metafile = true
 
 [[files]]
@@ -3011,7 +3011,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-enchantment-industry.pw.toml"
-hash = "33b17528b8c3f5c71990b228cffa10cc32587cbb11e0962493e07f896353084d"
+hash = "f83046c58790765272f92d2cd30b8e8118930b73da10e6e571879280cf857834"
 metafile = true
 
 [[files]]
@@ -3051,7 +3051,7 @@ metafile = true
 
 [[files]]
 file = "mods/createschematicchecker.pw.toml"
-hash = "9fda5f18a0659537da105dca9a22cb3d7930094a3c8e4b2ade662cf31a88609a"
+hash = "0a4a3c140044bd3fcd22a6fb01a92f8114bfd8bf1f8d6d9a68b40479f39926cb"
 metafile = true
 
 [[files]]
@@ -3096,7 +3096,7 @@ metafile = true
 
 [[files]]
 file = "mods/distanthorizons.pw.toml"
-hash = "cd2c2c13481b3d6062962d0b4138cd2b8edc29576f3f3de553a427a165817fe3"
+hash = "fb47dc978d265876e21dfb608cbc010b641e56ce2f7477df981bdaf2d3e8bf0f"
 metafile = true
 
 [[files]]
@@ -3292,7 +3292,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-paintings.pw.toml"
-hash = "41509a09be100bc7c18722bcac252c6c3dadba6561887930f61c1ee694cc1b32"
+hash = "147038c3713b3d909fb32aa16a64709114490d26850968ffa1f6a912d3429d21"
 metafile = true
 
 [[files]]
@@ -3453,7 +3453,7 @@ metafile = true
 
 [[files]]
 file = "mods/lets-do-furniture-another-furniture-handcrafted-create-sable.pw.toml"
-hash = "f55c7c571b602070ec7cb1e07b9abe2d3380fd1aefe05d3fb9ef26d26c1fbfbc"
+hash = "2b94c5f8b4efa9e636e888736d4a5608a26722ac1c764ad003728477ad83ffe8"
 metafile = true
 
 [[files]]
@@ -3473,7 +3473,7 @@ metafile = true
 
 [[files]]
 file = "mods/lets-do-vinery.pw.toml"
-hash = "1b344703e4ce85759c6facc92449277e97c71c20c3b93a71384c908e146247c3"
+hash = "bcc318178951cc7daeb7f19e9ca4253f7f7f12b898115345a9e449445c966c97"
 metafile = true
 
 [[files]]
@@ -3482,8 +3482,8 @@ hash = "9f08ce7954ea68e586f504d5be9c964366903f6dfef79fd44ed5141bdaa43224"
 metafile = true
 
 [[files]]
-file = "mods/letsdo-foundation-neoforge-1.1.2.jar"
-hash = "4b5f526c4b0bd77e236e94409bf1266de95e007a0409ba959c8ba9706bf59db3"
+file = "mods/letsdo-foundation-neoforge-1.1.3.jar"
+hash = "72f2c59754e25cb91b18a67d49817f41d6e4605fc3e9eb80ae166b72d14f2292"
 
 [[files]]
 file = "mods/lithium.pw.toml"
@@ -3502,7 +3502,7 @@ metafile = true
 
 [[files]]
 file = "mods/loconautics.pw.toml"
-hash = "418918c1a47b169b1ea2a3acddac5a2616d59e64d3853cb29cb8f1099f95a810"
+hash = "67d0069959e9378702fb5431a7e9f261b6bd22bea883bbae213d539d528c525d"
 metafile = true
 
 [[files]]
@@ -3542,17 +3542,17 @@ metafile = true
 
 [[files]]
 file = "mods/modernfix.pw.toml"
-hash = "2dea57e672128e03b8f97425d0071e64363e52608d1af48198a9376bc1b3c78d"
+hash = "b062b65004867d720f04568fdfb0902e2c613e3f62f78a32ee3ead874ea5220f"
 metafile = true
 
 [[files]]
 file = "mods/modonomicon.pw.toml"
-hash = "66c78629318e585cc6c40f57175cb262339335d2038a83017e07cc8f66d6f2ea"
+hash = "1f4a0c745bf792dd706a7cb1fc1ae3ccbca4810cdb0dbcc9def9e4277fcadc8e"
 metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "f7b67811b9ce51d2727ddcc3024de774fd3a3d2037907cef9f3c483caa937e5c"
+hash = "c621ad5b4f2a57bebc062667388eb636ab540633b4663cd4875f268b7a8bd3a6"
 metafile = true
 
 [[files]]
@@ -3591,7 +3591,7 @@ metafile = true
 
 [[files]]
 file = "mods/neo-origins.pw.toml"
-hash = "f5bed23092f42afdf080e381ba98a0a3cc117fbe150faa7f7d190ba53c4971df"
+hash = "0119da2141f0eb592fd814bff6718fa8627c5ba1ae6754f2c86112c0c4287071"
 metafile = true
 
 [[files]]
@@ -3704,7 +3704,7 @@ hash = "608481672d6afbd0926427e58dcbfb1c66421d9364aa00e67696bcdc9c5f5cc0"
 
 [[files]]
 file = "mods/relics-mod.pw.toml"
-hash = "8d6c3aae4083ea07daa3c514e52a3417bffa7d793b6ddd389b9427a7cb9c83b3"
+hash = "614f41509cc027e7b0ca259b03a660d36ed31b07137fe67278ad4440cc569871"
 metafile = true
 
 [[files]]

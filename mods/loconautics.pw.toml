@@ -1,14 +1,19 @@
-name = "Create: Loconautics"
-filename = "loconautics-0.1.4BETA.jar"
-side = "both"
+filename = 'loconautics-0.1.5BETA.jar'
+name = 'Create: Loconautics'
+side = ''
+x-prismlauncher-dependencies = []
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = '0.1.5BETA'
 
 [download]
-url = "https://cdn.modrinth.com/data/VeDZqxHa/versions/UFlwCsft/loconautics-0.1.4BETA.jar"
-hash-format = "sha256"
-hash = "f0e9733e1fa5c95c2386ae9feadab75fc1765caf96d126f8db32f0a2c44f8e9e"
-mode = "url"
+hash = '53d4a921b5dad147f49d81dfea06f523aafbc92b41da34f4772b5ca95df469261715eb9659cc1b44499164c0fff2486cabde67fbe6968468826caaaa141dbe67'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/VeDZqxHa/versions/dG5XuXq7/loconautics-0.1.5BETA.jar'
 
-[update]
 [update.modrinth]
-mod-id = "VeDZqxHa"
-version = "UFlwCsft"
+mod-id = 'VeDZqxHa'
+version = 'dG5XuXq7'

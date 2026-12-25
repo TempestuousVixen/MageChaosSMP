@@ -1,14 +1,82 @@
-name = "Furniture with create and sable compat"
-filename = "createfurnitureseats-5.0.jar"
-side = "both"
+filename = 'createfurnitureseats-6.0.jar'
+name = '[Furniture] Create/Sable Compat'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1', '1.21.2', '1.21.3', '1.21.4', '1.21.5', '1.21.6', '1.21.7', '1.21.8', '1.21.9', '1.21.10', '1.21.11' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '6.0'
 
 [download]
-url = "https://cdn.modrinth.com/data/W2K5jx3j/versions/nCfG3qog/createfurnitureseats-5.0.jar"
-hash-format = "sha256"
-hash = "cae0cbda3d5e190fab5b06136e2b59620757d2c0d670aa091873ad203fe54524"
-mode = "url"
+hash = '0a4b2c2e41e91f70aaee82449de60545bfbd10b2de6f8d36e185d6b8d4c71b417bc0f52b2da0d7672ee77ae2ea73e66bf3b13ab2e5b400880b44d8a6efa32f06'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/W2K5jx3j/versions/rI49HsJO/createfurnitureseats-6.0.jar'
 
-[update]
 [update.modrinth]
-mod-id = "W2K5jx3j"
-version = "nCfG3qog"
+mod-id = 'W2K5jx3j'
+version = 'rI49HsJO'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'bxNeVD9o'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'hNxmWV9g'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'CZaz7aje'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '3JQDJrYW'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'T9PomCSv'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ulloLmqG'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'TNcLBDkY'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'oWaK0Q19'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'pJmCFF0p'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = '1bLZdx1u'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'sFamPxlk'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'dtWC90iB'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'qnQsVE2z'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'MZFE37e3'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'r4Knci2k'
+type = 'OPTIONAL'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'

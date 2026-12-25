@@ -1,14 +1,26 @@
-name = "Create: Enchantment Industry"
-filename = "create-enchantment-industry-2.5.4b.jar"
-side = "both"
+filename = 'create-enchantment-industry-2.5.4c.jar'
+name = 'Create: Enchantment Industry'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Beta'
+x-prismlauncher-version-number = '2.5.4c'
 
 [download]
-url = "https://cdn.modrinth.com/data/JWGBpFUP/versions/L6VSDdC4/create-enchantment-industry-2.5.4b.jar"
-hash-format = "sha256"
-hash = "0230b4dfa5af59bc91aef6a26f13165aeeec7026969ce39c823fc3d198e2241d"
-mode = "url"
+hash = '37e56ed308cae45eed648b76766037db8a04fd1e22bdea4895569bae558fdfa4b4291c2a5e8b3ba565cd76ec2849dc4b91774bba038958d5cf7e31e74fa20357'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/JWGBpFUP/versions/bvnLytrK/create-enchantment-industry-2.5.4c.jar'
 
-[update]
 [update.modrinth]
-mod-id = "JWGBpFUP"
-version = "L6VSDdC4"
+mod-id = 'JWGBpFUP'
+version = 'bvnLytrK'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'dzb1a5WV'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LNytGWDc'
+type = 'REQUIRED'

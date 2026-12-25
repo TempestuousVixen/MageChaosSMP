@@ -1,14 +1,22 @@
-name = "Modonomicon"
-filename = "modonomicon-1.21.1-neoforge-1.123.4.jar"
-side = "both"
+filename = 'modonomicon-1.21.1-neoforge-1.124.1.jar'
+name = 'Modonomicon'
+side = ''
+x-prismlauncher-loaders = [ 'neoforge' ]
+x-prismlauncher-lock-update = false
+x-prismlauncher-mc-versions = [ '1.21.1' ]
+x-prismlauncher-release-type = 'Release'
+x-prismlauncher-version-number = '1.21.1-1.124.1'
 
 [download]
-url = "https://cdn.modrinth.com/data/692GClaE/versions/gzucPsJw/modonomicon-1.21.1-neoforge-1.123.4.jar"
-hash-format = "sha256"
-hash = "bce843366dde4c03f7c0e882e128f526f5314699e18ee4079e7be0488f19da27"
-mode = "url"
+hash = 'f39a9e6d656e3d58ecd83fc10cb261d3161ea137e5bfa8f26fd0ffe460944c5ba5b116905f2239639118961d86896fd26161589c8249e959fea5c5c1330f3d5e'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/692GClaE/versions/joDGkXo9/modonomicon-1.21.1-neoforge-1.124.1.jar'
 
-[update]
 [update.modrinth]
-mod-id = "692GClaE"
-version = "gzucPsJw"
+mod-id = '692GClaE'
+version = 'joDGkXo9'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'u6dRKJwZ'
+type = 'OPTIONAL'
