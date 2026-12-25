@@ -1,6 +1,6 @@
 filename = 'neoorigins-3.0.2+1.21.1.jar'
 name = 'NeoOrigins'
-side = ''
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]

@@ -1,6 +1,6 @@
 filename = 'modonomicon-1.21.1-neoforge-1.124.1.jar'
 name = 'Modonomicon'
-side = ''
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]

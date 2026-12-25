@@ -1,6 +1,6 @@
 filename = 'immersive_paintings-neoforge-1.21.1-0.8.3.jar'
 name = 'Immersive Paintings'
-side = ''
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]

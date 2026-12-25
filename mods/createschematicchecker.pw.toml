@@ -1,6 +1,6 @@
 filename = 'createschematicchecker-3.34.78-6.0-neoforge-1.21.1.jar'
 name = 'Create:Schematic Checker'
-side = ''
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]

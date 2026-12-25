@@ -1,6 +1,6 @@
 filename = 'DistantHorizons-3.5.0-1.21.1-fabric-neoforge.jar'
 name = 'Distant Horizons'
-side = ''
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge', 'fabric' ]
 x-prismlauncher-lock-update = false

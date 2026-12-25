@@ -1,6 +1,6 @@
 filename = 'createdeco-2.2.0.jar'
 name = 'Create Deco'
-side = ''
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false

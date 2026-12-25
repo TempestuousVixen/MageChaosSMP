@@ -1,6 +1,6 @@
 filename = 'loconautics-0.1.5BETA.jar'
 name = 'Create: Loconautics'
-side = ''
+side = 'both'
 x-prismlauncher-dependencies = []
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false

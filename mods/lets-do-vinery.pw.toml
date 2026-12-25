@@ -1,6 +1,6 @@
 filename = 'letsdo-vinery-neoforge-1.5.7.jar'
 name = "[Let's Do] Vinery"
-side = ''
+side = 'both'
 x-prismlauncher-loaders = [ 'neoforge' ]
 x-prismlauncher-lock-update = false
 x-prismlauncher-mc-versions = [ '1.21.1' ]
