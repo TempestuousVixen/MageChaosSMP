@@ -12,7 +12,7 @@ x-prismlauncher-version-number = '[NeoForge 1.21.1] Generator Accelerator 2 v2.0
 hash = '708208c1f5e7a74b60b74a792dd87c3a6dec333b'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
-url = ''
+url = 'https://www.curseforge.com/minecraft/mc-mods/generator-accelerator/download/9551894'
 
 [update.curseforge]
 file-id = 9551894

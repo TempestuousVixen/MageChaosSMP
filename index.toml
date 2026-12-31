@@ -3226,7 +3226,7 @@ metafile = true
 
 [[files]]
 file = "mods/generator-accelerator.pw.toml"
-hash = "530e34010b85203bbd57149b498843d46c465d022badd0724a09fd40ea5acf31"
+hash = "211e05076b22ccf342a92edba158df5f8998dc684a9d188e0e9545beaa91c7fc"
 metafile = true
 
 [[files]]
