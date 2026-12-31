@@ -2891,11 +2891,6 @@ hash = "0e56f42e94ad8f5cb794809a3bee74d4cc0786a7d56b1f97ffc113b4f9f7f7d4"
 metafile = true
 
 [[files]]
-file = "mods/c2me-neoforge.pw.toml"
-hash = "8e84e0b9d1dbed21c7f961337f9cc60497d6a54778fa32887fc9763651898031"
-metafile = true
-
-[[files]]
 file = "mods/caelus.pw.toml"
 hash = "5681ae59eb7fed062940bd8ef95822fe88dca96fd1be07a609a6c79685aee29a"
 metafile = true
@@ -3227,6 +3222,11 @@ metafile = true
 [[files]]
 file = "mods/geckolib.pw.toml"
 hash = "4dd6082b6c5fd887ede625cc4d7cc0dba10eb5d37afb7a470a98395919aacc9b"
+metafile = true
+
+[[files]]
+file = "mods/generator-accelerator.pw.toml"
+hash = "530e34010b85203bbd57149b498843d46c465d022badd0724a09fd40ea5acf31"
 metafile = true
 
 [[files]]
