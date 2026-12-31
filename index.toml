@@ -3225,9 +3225,8 @@ hash = "4dd6082b6c5fd887ede625cc4d7cc0dba10eb5d37afb7a470a98395919aacc9b"
 metafile = true
 
 [[files]]
-file = "mods/generator-accelerator.pw.toml"
-hash = "211e05076b22ccf342a92edba158df5f8998dc684a9d188e0e9545beaa91c7fc"
-metafile = true
+file = "mods/generatoraccelerator2-neoforge-1.21.1-2.0.21.259.jar"
+hash = "b007fd6bad28580b0f9958909997166abb336c995102f77ba3c416863fb1e638"
 
 [[files]]
 file = "mods/geophilic-backport.pw.toml"
